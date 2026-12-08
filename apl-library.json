@@ -1,0 +1,20 @@
+{
+  "name": "realpython_reader_zasymovych",
+  "package": "realpython-reader-zasymovych",
+  "version": "1.0.0",
+  "title": "مكتبة realpython_reader_zasymovych — مكتبة reader للغة APL للغة APL",
+  "description": "مكتبة reader للغة APL. كلمات عربية للغة APL تلف حزمة reader.",
+  "entry": "realpython_reader_zasymovych_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "realpython-reader-zasymovych"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "realpython_reader_zasymovych"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-realpython_reader_zasymovych"
+}
